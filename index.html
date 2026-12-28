@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keita Arai | モバイルアプリエンジニア</title>
+<meta name="description" content="iOS（Swift / SwiftUI）と Android（Kotlin / Jetpack Compose）のモバイルアプリエンジニア Keita Arai のポートフォリオ">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <h1>Keita Arai</h1>
+  <p>モバイルアプリエンジニア</p>
+  <nav>
+    <a href="#about">自己紹介</a>
+    <a href="#works">実績</a>
+    <a href="#skills">スキル</a>
+    <a href="#history">職務経歴</a>
+    <a href="#sheet">スキルシート</a>
+    <a href="#links">リンク</a>
+  </nav>
+</aside>
+<main>
+  <section id="about">
+    <h2>自己紹介</h2>
+    <p>iOS（Swift / SwiftUI）と Android（Kotlin / Jetpack Compose）の両方で、設計からテスト・リリースまでを一貫して担当できるモバイルアプリエンジニアです。2020 年から約 6 年、PG・PL・PM を経験し、2〜40 名規模のチームで開発してきました。</p>
+    <div class="item">
+      <h3>0→1 のリリース</h3>
+      <div>新規のマッチングアプリを、アプリ側すべて 1 人で担当して App Store へリリース（7 か月）。</div>
+    </div>
+    <div class="item">
+      <h3>大規模・長期の開発</h3>
+      <div>動画配信アプリの設計〜リリースを担当（20 名規模・33 か月）。iOS / Android の両方を実装。</div>
+    </div>
+    <div class="item">
+      <h3>上流・マネジメント</h3>
+      <div>顧客窓口、進捗管理、工数見積もり、基本設計書の作成とレビュー（PL / PM 経験）。</div>
+    </div>
+    <div class="item">
+      <h3>品質と効率化</h3>
+      <div>ユニットテスト・UI テスト、CI/CD の構築、AI エージェントを開発フローへ組み込む運用整備。直近では AI 駆動開発の導入で、1 か月で 150 件以上の PR を出し、大きな障害なく開発速度と品質の両面でチームに貢献。</div>
+    </div>
+  </section>
+
+  <section id="works">
+    <h2>実績</h2>
+    <p><a href="https://iarainc.com/">株式会社iara</a> 代表取締役。ストア公開しているアプリは、法人で企画・設計・実装・リリースまで担当しています。</p>
+    <!-- TODO: 法人のストアアプリが決まったら、以下の形式でカードを追加する
+    <div class="item">
+      <h3>アプリ名</h3>
+      <div class="meta">担当範囲 ・ 技術 ・ <a href="#">App Store</a> ・ <a href="#">Google Play</a></div>
+      <div>概要</div>
+    </div>
+    -->
+  </section>
+
+  <section id="skills">
+    <h2>スキル</h2>
+    <dl class="skills">
+      <dt>言語</dt><dd>Swift, Kotlin, Java, PHP, SQL, HTML / CSS / JavaScript</dd>
+      <dt>UI</dt><dd>SwiftUI, Jetpack Compose, CustomView, Lottie</dd>
+      <dt>アーキテクチャ</dt><dd>MVVM + Repository + UseCase, ReactorKit, The Composable Architecture (TCA), SPM マルチモジュール</dd>
+      <dt>非同期</dt><dd>RxSwift, RxKotlin, Combine, Swift Concurrency, Kotlin Flow, Kotlin コルーチン</dd>
+      <dt>通信・API</dt><dd>REST API, OpenAPI Generator, gRPC（双方向通信）</dd>
+      <dt>動画・描画</dt><dd>動画配信基盤, Player SDK（動画・広告・計測）, OpenGL（MP4 処理）</dd>
+      <dt>クラウド・解析</dt><dd>Firebase, GCP, GA4</dd>
+      <dt>テスト</dt><dd>XCTest, Swift Testing, XCUITest</dd>
+      <dt>CI/CD</dt><dd>Bitrise, GitHub Actions, Xcode Cloud</dd>
+      <dt>申請・配布</dt><dd>App Store Connect, TestFlight, Google Play Console</dd>
+      <dt>AI 活用</dt><dd>Codex, Cursor, Claude</dd>
+    </dl>
+  </section>
+
+  <section id="history">
+    <h2>職務経歴</h2>
+    <!-- 顧客名・案件名は伏せている。スキルシートの 2 行目の No.12（2026/12〜）は未反映（TODO: 確認する） -->
+    <div class="item">
+      <h3>2025/09〜2026/11 ・ 配信アプリ（iOS）</h3>
+      <div class="meta">PG ・ 40 名 ・ Swift / SwiftUI / TCA</div>
+      <div>SPM マルチモジュール構成で実装。動画・広告・計測の基盤、Xcode Cloud の CI/CD を整備。AI エージェントの運用（レビュー手順、計画→実行→振り返りの仕組み）をチームに展開。</div>
+    </div>
+    <div class="item">
+      <h3>2022/11〜2025/07 ・ 動画配信アプリ（iOS / Android）</h3>
+      <div class="meta">PG ・ 20 名 ・ Swift / SwiftUI / Kotlin / Jetpack Compose</div>
+      <div>新規アプリの設計〜リリースを担当。OpenGL による MP4 処理、gRPC の双方向通信、OpenAPI Generator によるクライアント生成、Bitrise / GitHub Actions の CI/CD を構築。</div>
+    </div>
+    <div class="item">
+      <h3>2022/05〜2022/11 ・ マッチングアプリ（iOS）</h3>
+      <div class="meta">PG ・ 2 名 ・ SwiftUI / TCA</div>
+      <div>アプリ側を開発・テスト・リリースまで 1 人で担当。サブスクリプション課金、SNS ログイン、App Store 申請を実装。リリース後の DL 数は 1,000 件を突破。</div>
+    </div>
+    <div class="item">
+      <h3>2022/02〜2022/05 ・ 睡眠計測アプリ（iOS / Android / Web）</h3>
+      <div class="meta">PM ・ 7 名 ・ Swift / Java / PHP</div>
+      <div>顧客窓口、進捗管理、工数見積もりを担当。基本設計書の作成と、他メンバーの設計書のレビュー。</div>
+    </div>
+    <div class="item">
+      <h3>2022/01〜2022/04 ・ アパレル向けアプリ（iOS）</h3>
+      <div class="meta">PL ・ 6 名 ・ Swift / ReactorKit / RxSwift</div>
+      <div>初の PL として 6 名を 4 か月リード。GA4 のログ設計からテストまでを担当し、納期を遵守。</div>
+    </div>
+    <div class="item">
+      <h3>2022/01〜2022/03 ・ スマートフォン向け標準アプリ（Android）</h3>
+      <div class="meta">PG ・ 5 名 ・ Kotlin / Kotlin Flow</div>
+      <div>Lottie によるアニメーション、CustomView でのレイアウトを実装し、担当機能を 3 か月で実装。</div>
+    </div>
+    <div class="item">
+      <h3>2021/10〜2021/12 ・ 医療向けファイル共有アプリ（iOS）</h3>
+      <div class="meta">PG ・ 3 名 ・ Swift / XCUITest</div>
+      <div>新 OS・Swift・OSS の更新に追従。XCUITest を CI/CD に組み込み、VPN・WebDAV 接続を実装。</div>
+    </div>
+    <div class="item">
+      <h3>2021/07〜2021/10 ・ 健康支援ゲームアプリ（Android）</h3>
+      <div class="meta">PG ・ 3 名 ・ Kotlin / Java / Firebase</div>
+      <div>要件定義からリリースまでを担当。既存の Java コード（100 ファイル以上）を Kotlin へ移行。</div>
+    </div>
+    <div class="item">
+      <h3>2021/07〜2021/09 ・ データ移行アプリ（Android）</h3>
+      <div class="meta">PG ・ 7 名 ・ Kotlin / Koin</div>
+      <div>設計からリリースまでを 3 か月で担当。MVVM + Repository + UseCase を採用し、GA4 を導入。</div>
+    </div>
+    <div class="item">
+      <h3>2021/01〜2021/06 ・ 健康支援アプリ（Android）</h3>
+      <div class="meta">PG ・ 20 名 ・ Kotlin / RxKotlin</div>
+      <div>20 名規模のチームで、割り当てられた機能の開発〜テストを担当。</div>
+    </div>
+    <div class="item">
+      <h3>2020/01〜2020/12 ・ 独学・研修</h3>
+      <div class="meta">Swift / Kotlin</div>
+      <div>独学で iOS / Android アプリを作成後、研修で Google Play 申請までを一通り経験。</div>
+    </div>
+  </section>
+
+  <section id="sheet">
+    <h2>スキルシート</h2>
+    <!-- assets/skillsheet.pdf は、このページを印刷用スタイルで PDF にしたもの。内容を変えたら作り直す -->
+    <p><a href="assets/skillsheet.pdf">スキルシート（PDF）をダウンロード</a></p>
+  </section>
+
+  <section id="links">
+    <h2>リンク</h2>
+    <p><a href="https://github.com/KeitaArai8">GitHub</a> ・ <a href="https://zenn.dev/chiii">Zenn</a> ・ <a href="https://iarainc.com/">株式会社iara</a> ・ <a href="mailto:info@iarainc.com">info@iarainc.com</a></p>
+  </section>
+</main>
+</body>
+</html>
